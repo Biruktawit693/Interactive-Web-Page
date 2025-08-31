@@ -1,0 +1,65 @@
+/* Light mode (default) */
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header, section {
+    background-color: #fff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+button {
+    padding: 8px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* FAQ answer hidden by default */
+.faq-answer {
+    display: none;
+    margin-top: 5px;
+}
+
+.faq-answer.visible {
+    display: block;
+}
+
+/* Tabs */
+.tab-content { display: none; padding: 10px; margin-top: 10px; border: 1px solid #ccc; }
+.tab-content.active { display: block; }
+.tab-btn { padding: 8px 12px; margin-right: 5px; cursor: pointer; }
+.tab-btn.active { background-color: #333; color: #fff; }
+
+/* Form */
+.error { color: red; font-size: 0.9em; }
+.success { color: green; font-size: 1em; margin-top: 10px; }
+
+/* Dark mode */
+body.dark-mode {
+    background-color: #1c1c1c;
+    color: #f4f4f4;
+}
+
+body.dark-mode header,
+body.dark-mode section {
+    background-color: #2c2c2c;
+    color: #f4f4f4;
+}
+
+body.dark-mode button {
+    background-color: #f4f4f4;
+    color: #333;
+}

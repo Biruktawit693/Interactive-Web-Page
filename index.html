@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Interactive Web Page Assignment</h1>
+        <button id="theme-toggle">Toggle Dark/Light Mode</button>
+    </header>
+
+    <main>
+        <!-- Counter Section -->
+        <section id="counter-section">
+            <h2>Click Counter</h2>
+            <p>Button clicked <span id="counter">0</span> times.</p>
+            <button id="increment-btn">Click Me!</button>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq-section">
+            <h2>FAQ</h2>
+            <div class="faq-item">
+                <button class="faq-question">What is JavaScript?</button>
+                <div class="faq-answer">JavaScript is a programming language for the web.</div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">What is DOM?</button>
+                <div class="faq-answer">DOM stands for Document Object Model, which lets JavaScript interact with HTML elements.</div>
+            </div>
+        </section>
+
+        <!-- Tabbed Interface Section -->
+        <section id="tabs-section">
+            <h2>Tabbed Interface</h2>
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="tab1">About</button>
+                <button class="tab-btn" data-tab="tab2">Services</button>
+                <button class="tab-btn" data-tab="tab3">Contact</button>
+            </div>
+            <div class="tab-content active" id="tab1">Welcome to our website!</div>
+            <div class="tab-content" id="tab2">We offer web development services.</div>
+            <div class="tab-content" id="tab3">Contact us at contact@example.com</div>
+        </section>
+
+        <!-- Form Section -->
+        <section id="form-section">
+            <h2>Sign Up Form</h2>
+            <form id="signup-form" novalidate>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <span class="error" id="name-error"></span>
+
+                <label for="email">Email:</label>
+                <input type="text" id="email" name="email" required>
+                <span class="error" id="email-error"></span>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+                <span class="error" id="password-error"></span>
+
+                <button type="submit">Submit</button>
+                <p id="form-success" class="success"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
